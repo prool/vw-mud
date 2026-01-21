@@ -410,7 +410,7 @@ int main( int argc, char **argv )
     boot_db( );
     snprintf( log_buf, MAX_INPUT_LENGTH*2, "Vampire Wars is ready to rock on port %d.", port );
     log_string( log_buf );
-    bug( "Crash/Reboot.", 0 );
+    //bug( "Crash/Reboot.", 0 ); // prool: delete bored message
     game_loop_unix( control );
     close( control );
 #endif
