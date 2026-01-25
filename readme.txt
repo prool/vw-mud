@@ -46,4 +46,13 @@ Differences under Cygwin:
 
 I never did manage to get a startup script to work under cygwin, but then it didn't bother me because I was only ever using it for local testing of code I was working on.
 
+-----
 
+
+Binary executable for Windows - https://mud.kharkov.org/files/windows11-binaries/vw-mud.zip
+
+Prool
+
+Duisburg, Germany, year 2026
+
+Glory for Ukraine!
