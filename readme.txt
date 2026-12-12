@@ -48,8 +48,7 @@ I never did manage to get a startup script to work under cygwin, but then it did
 
 -----
 
-
-Binary executable for Windows - https://mud.kharkov.org/files/windows11-binaries/vw-mud.zip
+Binary executable for Windows - https://virtustan.net/files/MUD/vw-mud.zip
 
 Prool
 
